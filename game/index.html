@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ninth Bell Tactics — every enemy intent, telegraphed</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <div class="brand"><div class="bell">◉</div><div>
+    <h1>NINTH BELL TACTICS</h1>
+    <p>Every enemy intent is telegraphed. Every shot is forecast. No dice you didn't agree to.</p>
+  </div></div>
+  <div class="hdr-stats">
+    <div><span id="turn">TURN 1</span><small>seed #913 · deterministic</small></div>
+    <div><span id="objective">HOLD THE SHRINE</span><small>defeat the Bell Warden</small></div>
+    <button id="endturn">END TURN ▸</button>
+  </div>
+</header>
+<main>
+  <aside id="squad"><h2>YOUR SQUAD · 2 AP EACH</h2><div id="cards"></div>
+    <div class="legend"><h3>TERRAIN</h3>
+      <p><i class="sw forest"></i>Forest — cover −25% hit, cost 2</p>
+      <p><i class="sw high"></i>High ground — +15% hit</p>
+      <p><i class="sw water"></i>Water / ruin — impassable</p>
+      <p><i class="sw shrine"></i>Shrine — hold it, heal 4/turn</p>
+    </div>
+  </aside>
+  <section id="boardwrap">
+    <canvas id="board" width="920" height="540"></canvas>
+    <div id="toolbar"></div>
+    <p id="hint">Click a hero → blue tiles move · red outline attacks · forecast prices cover, height &amp; range before you commit. <b>U</b> undo move · <b>Space</b> end turn</p>
+  </section>
+  <aside id="side">
+    <div class="panel" id="forecast"><h2>COMBAT FORECAST</h2><div id="fc-body"></div></div>
+    <div class="panel"><h2>ENEMY INTENT — NEXT PHASE</h2><div id="intents"></div></div>
+    <div class="panel grow"><h2>BATTLE LOG</h2><div id="log"></div></div>
+  </aside>
+</main>
+<div id="banner" hidden></div>
+<script src="core.js"></script><script src="app.js"></script>
+</body></html>
